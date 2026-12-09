@@ -7,6 +7,8 @@ The LeadBoxer MCP server lets AI assistants such as Claude, Claude Code and Curs
 | `lookup_ip`          | Identifies the company behind an IP address: organisation, domain, ISP, usage type and location     | 20      |
 | `lookup_domain`      | Enriches a company domain with firmographics: industry, employees, description, address and LinkedIn | 10      |
 | `lookup_email`       | Finds the professional profile behind a work email: name, headline, LinkedIn, seniority, location and work history | 50 per profile found, none if no one is found |
+| `lookup_persona`     | Finds the people at a company who match a persona (job titles): name, title, location and LinkedIn, up to 25 | 10 when someone is found, none otherwise |
+| `lookup_persona_email` | Finds the work email of one person, from a LinkedIn URL or name plus company domain | 25 per email found, none otherwise |
 | `get_credit_balance` | Shows your remaining credits                                                                       | Free    |
 
 All tools are read-only: they never change data in your LeadBoxer account. Lookups use the same credits as the App.
