@@ -70,6 +70,15 @@ You can define your ICPs under [Goals & Targets](elements/goals-and-targets.md),
 
 A Persona describes the type of person you want to reach within your ideal customers, for example by job title, seniority or country. LeadBoxer uses your personas to find and tag the matching people at an account. See [Goals & Targets](elements/goals-and-targets.md).
 
+### Unknown company
+
+"Unknown company" means LeadBoxer recorded the visit (pages, time, referrer, location, device) but could not link the visitor's IP address to an organisation. It usually happens for one of two reasons:
+
+* The visitor was on a consumer internet provider or mobile network, such as a home broadband or 4G connection. LeadBoxer filters out tens of thousands of these providers, so you don't see names like Vodafone or Comcast as companies.
+* The company's IP address isn't registered to it, for example when it uses shared office space or a VPN.
+
+The share of unknown companies is lower for B2B sites, for weekday traffic and for sites with regular visitors. To identify more of them, connect what visitors tell you themselves: form fills, logins and [email tracking](../integrations/email/README.md) turn an unknown visit into a known lead. Developers can run the same identification with the [IP to Company API](https://www.leadboxer.com/capabilities/ip-to-company).
+
 ### **s. e. = single event (visit)**
 
 A “single event” visit is defined when a lead or visitor views a single page of your site, and no second event was registered.
