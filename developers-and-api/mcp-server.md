@@ -15,6 +15,8 @@ All tools are read-only: they never change data in your LeadBoxer account. Looku
 
 ### Connect it
 
+In Claude, the quickest way is the [LeadBoxer listing in Claude's Connectors Directory](https://claude.ai/directory/leadboxer): click **Connect** and paste your API key.
+
 You need your LeadBoxer API key, from [Integrations → Data → API key](https://app.leadboxer.com/integrations-connectors/data/api-key) in the App. The server address and step-by-step setup for Claude, Claude Code, ChatGPT, Cursor, VS Code and other clients are on the developer portal: [LeadBoxer MCP server](https://developers.leadboxer.com/docs/mcp).
 
 Read more about what you can do with it on [leadboxer.com/mcp](https://www.leadboxer.com/mcp).
