@@ -8,11 +8,24 @@ Don't see Billing in the menu? Your role may not include billing. Ask the owner 
 
 ***
 
-### Choose or upgrade a plan
+### Choose a plan
 
-The Billing page shows the available plans and the credits each one includes. Pick a plan to start a subscription, or click **Upgrade Plan** to move to a bigger one.
+If you don't have a subscription yet, the Billing page shows the available plans and the credits each one includes. Pick a plan to start your subscription. For plan prices and what each plan includes, see [LeadBoxer Pricing Explained](leadboxer-pricing-explained.md).
 
-Upgrades take effect immediately. For plan prices and what each plan includes, see [LeadBoxer Pricing Explained](leadboxer-pricing-explained.md).
+### Change your plan
+
+1. Open **Billing** from the profile menu.
+2. Click **Change Plan**.
+3. Pick a plan. Each plan shows whether it is an upgrade or a downgrade, its price and the credits it includes.
+4. Check the summary and confirm.
+
+**Upgrades** start right away. You pay the difference for the rest of your current billing period straight away, and the new plan's credits are added to your account immediately. Your renewal date stays the same.
+
+**Downgrades** start at your next renewal. Until then you keep your current plan and its credits. While a downgrade is scheduled, the Change Plan window shows the date, and you can click **Keep current plan** to undo it.
+
+{% hint style="info" %}
+Are you on an older plan, or is your subscription already set to cancel? Then you can't change your plan yourself. Email us at [hello@leadboxer.com](mailto:hello@leadboxer.com) and we'll change it for you.
+{% endhint %}
 
 ### Update payment details and download invoices
 
@@ -22,15 +35,15 @@ Click **Update Payment Details** or **Download Invoices** on the Billing page. T
 * update your billing address and VAT details
 * download past invoices
 
-### Change or cancel your subscription
+### Cancel your subscription
 
 1. Open **Billing** from the profile menu.
-2. Click **Upgrade Plan** to open the billing portal.
-3. In the billing portal, change your plan or cancel your subscription.
+2. Click **Update Payment Details** to open the billing portal.
+3. Choose **Cancel subscription**.
 
-Downgrades and cancellations take effect at the end of your current billing period. Until then you keep your plan and your included credits.
+Cancellations take effect at the end of your current billing period. Until then you keep your plan and your included credits. If you used more credits than your plan includes, that extra usage (overage) is charged on a final invoice at the end of the period. After that, your account moves to the free monthly credits.
 
-Can't find the option, or want help choosing a plan? Email us at [hello@leadboxer.com](mailto:hello@leadboxer.com).
+Want help choosing a plan? Email us at [hello@leadboxer.com](mailto:hello@leadboxer.com).
 
 ***
 
