@@ -54,6 +54,8 @@
   * [Automatic form tracking](integrations/website/automatic-form-tracking.md)
   * [Manual form tracking](integrations/website/manual-form-tracking.md)
   * [How to get (raw) lead data](integrations/website/how-to-get-raw-lead-data.md)
+  * [Send events from your server](integrations/website/send-events-from-your-server.md)
+  * [Keep tracking working with ad blockers](integrations/website/first-party-tracking-with-cloudflare.md)
   * [Magento](integrations/website/insert-the-lead-pixel-into-magento.md)
   * [Adobe Tag Manager](integrations/website/how-to-add-the-leadboxer-pixel-using-the-adobe-dynamic-tag-manager.md)
   * [Unbounce landing pages](integrations/website/track-unbounce-landing-pages.md)
