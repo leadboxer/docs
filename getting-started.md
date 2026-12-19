@@ -187,7 +187,7 @@ We also offer cross-domain tracking, which means that you can track across all o
 
 LeadBoxer offers a free Zapier integration so that you can use LeadBoxer data with most of your favourite software and sales tools without being a developer.
 
-This means you can a) set up a LeadBoxer account, b) collect leads, and c) send them where they need to go. For example; integration with SalesForce. LeadBoxer will work to identify leads on your site and feed them into your SalesForce CRM, so that they are visible to your sales team.
+Connect with your API key, pick a dataset, and send every new lead or visit where it needs to go, for example into Salesforce so your sales team sees it. Zap steps can also look up companies and people with LeadBoxer, for example to enrich a form submission.
 
 Get started with [LeadBoxer on Zapier](integrations/other/how-to-get-started-with-leadboxer-on-zapier/)
 
