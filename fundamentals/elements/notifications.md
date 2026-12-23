@@ -18,6 +18,8 @@ The alerts can be **very specific** (a particular company for account-based mark
 
 You can see all your segments and their notification settings on the Segments page. See [How to create a notification](../../guides/how-to-create-a-notification.md) for the steps.
 
+To send a lead to another tool the moment it matches a segment, use a [webhook](../../integrations/other/webhooks.md).
+
 ## Report notifications (weekly or monthly)
 
 A [Report](../reports.md) can be emailed on a schedule. Open the report, click the arrow next to **Export As PDF** to open the **Scheduled Report** options, turn on **Enable Notification**, pick **Weekly** (sent at the end of the week) or **Monthly** (sent at the end of the month) and add the recipients. The report is sent with the configuration it has when you save the notification.

@@ -8,6 +8,16 @@ description: >-
 
 Changes to LeadBoxer App. For changes to the API, see the [API changelog](https://developers.leadboxer.com/changelog).
 
+DECEMBER 2026
+
+## Webhooks: send leads to your own tools in real time
+
+LeadBoxer can now send a lead to another tool the moment it visits your website, enters a segment or gets a tag. Add a webhook under **Integrations → Data → Webhooks**, or tick **Real time (webhook)** when you save a segment. It works with Zapier, Make, n8n and your own server, on every plan. Each delivered lead uses 1 credit.
+
+Read more: [Webhooks](../integrations/other/webhooks.md)
+
+***
+
 NOVEMBER 2026
 
 ## Several API keys, rotate and delete

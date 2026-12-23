@@ -17,6 +17,7 @@ Prices are on the [LeadBoxer pricing page](https://www.leadboxer.com/pricing). F
 | Persona email lookup        | 25      |
 | Account summary (AI)        | 100     |
 | Visitor pageview (event)    | 1       |
+| Webhook lead message        | 1       |
 | Email open tracking         | Free    |
 | Email clickthrough tracking | Free    |
 | Form submit tracking        | Free    |
