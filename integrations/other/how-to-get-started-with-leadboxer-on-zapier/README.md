@@ -1,53 +1,53 @@
 # Zapier
 
-Follow these easy steps to connect your LeadBoard to whatever tool you want using Zapier:
+The LeadBoxer app for Zapier sends your leads to the tools you already use (CRM, Slack, Google Sheets, email and 7,000+ more), and enriches data from other apps with LeadBoxer lookups. You don't need to write any code.
 
-Sign up for a free Zapier account: [https://zapier.com/zapbook/leadboxer/](https://zapier.com/zapbook/leadboxer/) .
+{% hint style="info" %}
+**New in December 2026: LeadBoxer for Zapier 2.0.** It connects with your API key only and uses the official LeadBoxer API. Zaps built on the old version (where you logged in with email and API key) stop working on **31 January 2027**. To move a Zap over, open it, pick the LeadBoxer step again, and connect with your API key.
+{% endhint %}
 
-![](https://lh4.googleusercontent.com/YIbPnlTSlvgAUHUhl0ejloNli2ugzAiK37UffRvkzzGlvc0kqniVdW7dBtpshg13IDTuaEVvHr57us4tyRsj1l66BbjxUorG-q0-pT-sKdMyA9UTQ7ZdTxB3O53c6POjNbTflhUU)
+## What you can do
 
-Click ‘MAKE A ZAP!’
+**Triggers** (start a Zap):
 
-![](https://lh5.googleusercontent.com/o-uT-9coBgjEoRih9TL6TSR7JSLB9WHTHc24uVkAhNEjbs7G-8JCFkfk1-iJOnBPEcOClrkRaGAYMioYaM6Nb9ZNcpHACT62sAvCBjvAvuHZJmL_RrxyrX3oPS385ABJr9Hp8C81)
+* **New Lead**: a company or person visits your website for the first time.
+* **New Lead Visit**: a lead starts a new visit. You can filter on a page, for example `"/pricing"`.
 
-Enter a name for your zap, so you can keep track of all your different zaps easily.
+Both triggers let you pick a dataset (website) from a list, choose which lead types to include (identified companies, identified people, unidentified visitors), and set a minimum lead score.
 
-![](https://lh6.googleusercontent.com/pB1xjxDj7mnWLpM2LbJez1_gLtVjsNl-pjk0-Gh3NoqJnSUksQNZSFD8vaLAhIPM6GYTyZZO4WgPVU0ee79bNjbIMhMiYN9OFydknIRW-UaNh6xW8EwBCb6tNIQk4PWzdmpxo9rM)
+**Searches** (look up data in a Zap step):
 
-Search for Leadboxer and select it.
+* **Find Company by IP**: the company behind an IP address.
+* **Find Company by Domain**: firmographics for a company domain.
+* **Find Person by Email**: the professional profile behind a work email.
+* **Find People by Persona**: people at a company who match job titles.
+* **Find Work Email**: the work email of one of those people.
 
-![](https://lh6.googleusercontent.com/LOgULNWuWUBgsw09dgSmB1en7ziLgNofZxfqe2Dap0ebFg59EUbpWvuhoGnAPWjTyzsRu_bnCrPuu2XZwllP1yM1NLZ-t9MVja2hLST5XZib9A2M4BZq1Y5Zz1QZLNnBvzUOi3sL)
+**Action:**
 
-Choose new lead as a trigger for your zap and click continue
+* **Get Credit Balance**: the credits you have left. This is free.
 
-To get started with LeadBoxer on Zapier, first you will need to click to connect your LeadBoxer account to use with your Zap.
+Lookups use credits only when they find something. See [Pricing explained](../../../fundamentals/leadboxer-pricing-explained.md) for credit costs.
 
-![Click to connect LeadBoxer](https://s3.amazonaws.com/leadboxer-cdn/zapier/select-account.png)
+## Connect LeadBoxer
 
-Next, you'll be asked to provide both a LeadBoxer user email address and your API Key
+1. In Zapier, click **Create** → **Zaps** and search for **LeadBoxer**.
+2. Pick a trigger (for example **New Lead**) or a search.
+3. Click **Sign in** and paste your LeadBoxer **API key**. You find it in LeadBoxer under [Integrations → API key](https://app.leadboxer.com/integrations-connectors/data/api-key). No API key yet? Get a free one at [signup.leadboxer.com](https://signup.leadboxer.com).
+4. Choose your **Dataset** from the list. If you track several websites, make one Zap per dataset; you can add the dataset name as a tag in the next steps to keep track of where leads come from.
+5. (Optional) Choose the **Lead Types** and a **Minimum Lead Score**, for example 20, so only your best leads move on.
+6. Click **Test trigger**, add the app you want to send the lead to, and turn the Zap on.
 
-![LeadBoxer API Key](https://s3.amazonaws.com/leadboxer-cdn/zapier/provide-credentials.png)
+New Lead and New Lead Visit check for new leads every few minutes (how often depends on your Zapier plan).
 
-To find your API Key, you'll first want to log into your account and head to your profile.
+## Guides
 
-![LeadBoxer profile](https://s3.amazonaws.com/leadboxer-cdn/zapier/profile.png)
+* [Connect LeadBoxer to Salesforce with Zapier](connect-leadboxer-to-salesforce-with-zapier.md)
+* [Connect LeadBoxer to Pipedrive with Zapier](connect-leadboxer-to-pipedrive-with-zapier.md)
+* [Connect LeadBoxer to Slack with Zapier](connect-leadboxer-to-slack-with-zapier.md)
+* [Advanced Zapier usage](advanced-zapier-usage.md): call the LeadBoxer API from a Zap.
+* [Zapier webhook](zapier-webhook.md): send data from other tools into LeadBoxer.
 
-On the next screen, your key should be at the bottom of the page.
+Find the app on Zapier: [zapier.com/apps/leadboxer/integrations](https://zapier.com/apps/leadboxer/integrations). For developers: [Zapier on the developer portal](https://developers.leadboxer.com/docs/zapier).
 
-![LeadBoxer API Key in LeadBoxer account](https://s3.amazonaws.com/leadboxer-cdn/zapier/api-key.png)
-
-Paste your key back into your Zapier account and then “Continue”. If your email and API key was entered correctly your LeadBoxer account will now be successfully connected.
-
-![LeadBoxer connection successfull](https://s3.amazonaws.com/leadboxer-cdn/zapier/connect-account-done.png)
-
-Next you will have to select the dateset (website) you wish to connect for this Zap and continue.
-
-If you use Leadboxer for different datasets and wish to connect each of them to another tool, you will have to create a new zap for each dataset. It might be convenient to attach the datasets name as a tag to the lead in your tool to keep track of where your leads come from, this can be done in a later stadium of setting up your zap.&#x20;
-
-(Optional)  You can specify what leads need to be forwarded to your tool.  Here you can filter the leads for whatever criteria you wish. For example, if you only want leads with a leadscore of 20 or higher to be loaded into the selected tool.
-
-![](https://lh4.googleusercontent.com/0KCywBdDQe7B3Bn-NtMCP2K0xQqeCi746AbRhpIm4XLY05uYu7JtLic2tbqSJebZGeCwJvZBhEpEIabaWQnLRuX3opFMOZDF2bX82Ur-R2yq7bzS1DZl-Pts7RmN-KU5Y7rlXIEI)
-
-If you are using [Salesforce](connect-leadboxer-to-salesforce-with-zapier.md), [Pipedrive](connect-leadboxer-to-pipedrive-with-zapier.md), or [Slack](connect-leadboxer-to-slack-with-zapier.md)
-
-Still need help? [Contact us](mailto:hello@leadboxer.com)&#x20;
+Still need help? [Contact us](mailto:hello@leadboxer.com)

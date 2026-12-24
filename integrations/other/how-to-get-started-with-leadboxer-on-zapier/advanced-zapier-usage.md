@@ -10,7 +10,7 @@ This can be accomplished by setting up Zapier with these 5 steps (and you can ma
 
 Here are the detailes for each step:
 
-1\. Setup the LeadBoxer trigger and provide API key and select the correct dataset (website)
+1\. Set up the LeadBoxer **New Lead** or **New Lead Visit** trigger, connect with your API key and pick the dataset (website) from the list
 
 <figure><img src="https://d33v4339jhl8k0.cloudfront.net/docs/assets/565e1cb7c697915b26a5c214/images/60253aeab3ebfb109b581552/file-18ZLrIMMVe.png" alt=""><figcaption></figcaption></figure>
 
@@ -36,7 +36,7 @@ Then configure the webhook to call the [Assign Leads](https://developers.leadbox
 
   ```json
   {
-    "leadId": "<the lead ID from the LeadBoxer trigger>",
+    "leadId": "<the ID field of the New Lead trigger, or leadId from New Lead Visit>",
     "datasetId": "<your dataset ID>",
     "assignee": <the LeadBoxer user ID to assign the lead to>
   }

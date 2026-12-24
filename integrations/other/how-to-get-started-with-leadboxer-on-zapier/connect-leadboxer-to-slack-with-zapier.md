@@ -1,6 +1,6 @@
 # Connect Leadboxer to Slack with Zapier
 
-This guide continues where  [Getting started with LeadBoxer on Zapier](./) left off.
+This guide continues where  [Getting started with LeadBoxer on Zapier](./) left off: you have a Zap with the LeadBoxer **New Lead** trigger, connected with your API key and a dataset.
 
 Select Slack as the tool you want to be triggered by Leadboxer.
 

@@ -1,6 +1,6 @@
 # Connect Leadboxer to Pipedrive with Zapier
 
-This guide continues where  [Getting started with LeadBoxer on Zapier](README.md) left off.
+This guide continues where [Getting started with LeadBoxer on Zapier](README.md) left off: you have a Zap with the LeadBoxer **New Lead** trigger, connected with your API key and a dataset.
 
 Choose Pipedrive as the tool you want to be triggered by Leadboxer.
 
@@ -16,7 +16,7 @@ Select a title for your lead, this is the value the system will search for to pr
 
 ![](https://d33v4339jhl8k0.cloudfront.net/docs/assets/565e1cb7c697915b26a5c214/images/57583f55c697917dce6a6aec/file-1OTDXlb99S.png)
 
-You might want to add a filter before turning on your Zap, this way you can make sure only leads with sufficient information fill up your Salesforce pipeline. Where to add a filter is shown below.&#x20;
+You might want to add a filter before turning on your Zap, this way you can make sure only leads with sufficient information fill up your Pipedrive pipeline. Where to add a filter is shown below.&#x20;
 
 ![](https://lh4.googleusercontent.com/0KCywBdDQe7B3Bn-NtMCP2K0xQqeCi746AbRhpIm4XLY05uYu7JtLic2tbqSJebZGeCwJvZBhEpEIabaWQnLRuX3opFMOZDF2bX82Ur-R2yq7bzS1DZl-Pts7RmN-KU5Y7rlXIEI)
 
