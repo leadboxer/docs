@@ -16,6 +16,7 @@ Segments have several functions:&#x20;
 * To save as a combination of filters for easy access from the Segment drop-down menu.
 * Share your Segments with team-members/ colleagues.
 * As a start point for notifications - see this [article on setting up (email) alerts](notifications.md).
+* To send leads to your own tools in real time with a [webhook](../../integrations/other/webhooks.md)
 * As a start point for Lead Management in your [LeadBoard](../leadboard.md)
 
 If you would like to learn how to create your (first) segment use this tutorial:
@@ -34,7 +35,7 @@ Go to the bottom left corner of your screen and find the option ‘save’. This
 
 1. Here you will have the option to name your segment, but you can also set it to ‘private’ or ‘public’ (whether or not other users will have your segments available to them).
 2. Set Notification: Choose if you wish to receive or send notifications when new Leads match the criteria of your Segment. If so, you can set format, interval, recipients, etc.
-3. Review and save.
+3. Review and save. Account admins can also turn on **Real time (webhook)** here, to send the leads of this segment to another tool as they happen. See [Webhooks](../../integrations/other/webhooks.md).
 
 #### **Using segments**
 
