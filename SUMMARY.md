@@ -155,6 +155,7 @@
 * [Filter Leads from ad campaigns](guides/filter-leads-from-ad-campaigns.md)
 * [How to create a Workflow Automation](guides/how-to-create-a-workflow-automation.md)
 * [How to mask IP addresses](guides/how-to-mask-ip-addresses.md)
+* [Why is my company shown wrong?](guides/why-is-my-company-shown-wrong.md)
 
 ## Use cases
 
