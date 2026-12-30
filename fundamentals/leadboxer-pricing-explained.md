@@ -84,6 +84,8 @@ When your 25,000 free credits are used:
 
 The App notifies you as you approach your limit.
 
+On the Free plan and during the free trial, persona lookups (people and their work emails) also have a monthly cap. See [LeadBoxer credits](elements/leadboxer-credits.md).
+
 ***
 
 ## When should you upgrade?
