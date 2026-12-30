@@ -37,6 +37,10 @@ Prices are on the [LeadBoxer pricing page](https://www.leadboxer.com/pricing). F
 On the Free plan you can add a credit card to continue on pay-as-you-go once your 25,000 free credits are used.
 {% endhint %}
 
+{% hint style="info" %}
+On the Free plan and during the free trial, people lookups also have a monthly cap: persona lookups return up to 200 people a month on Free and 1,000 during the trial, and persona email lookups find up to 50 emails a month on Free and 250 during the trial. Paid plans have no such cap.
+{% endhint %}
+
 ***
 
 ### How to Track and Use Credits
