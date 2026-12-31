@@ -36,7 +36,7 @@ The key marked **Used by the App** is the one LeadBoxer App signs in with. You c
 
 Owners and admins of the account get an email when a key is created, rotated or deleted.
 
-API calls that identify or enrich data use the same credits as the App. The first 25,000 credits each month are free. See [LeadBoxer for developers](https://www.leadboxer.com/developers) and [pricing](https://www.leadboxer.com/pricing).
+API calls that identify or enrich data use the same credits as the App. A new developer account gets 100,000 trial credits for 14 days. After that, the first 25,000 credits each month are free. See [LeadBoxer for developers](https://www.leadboxer.com/developers) and [pricing](https://www.leadboxer.com/pricing).
 
 ### Useful links
 

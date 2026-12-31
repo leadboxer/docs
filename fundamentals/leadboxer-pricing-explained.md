@@ -12,7 +12,7 @@ LeadBoxer uses credits. You pay for what you use, not for which features you hav
 
 LeadBoxer has two pricing models, which use the same credits:
 
-* **Platform (pay-as-you-go).** For using the LeadBoxer Platform through the API. No monthly fee and **25,000 credits free every month**. Beyond that you add a credit card and pay per credit; the price per credit drops as your usage in the billing period grows.
+* **Platform (pay-as-you-go).** For using the LeadBoxer Platform through the API. No monthly fee. A new developer account starts with 100,000 trial credits for 14 days, and then gets **25,000 credits free every month**. Beyond that you add a credit card and pay per credit; the price per credit drops as your usage in the billing period grows.
 * **App plans (Starter, Growth, Scale).** A monthly subscription to LeadBoxer App with a set number of credits included each month, a lower price per credit, more users and longer data retention on each plan. App plans are cheaper when billed annually, and you can start with a 14-day free trial.
 
 The **Free** App plan uses the same 25,000 free monthly credits as the Platform.
