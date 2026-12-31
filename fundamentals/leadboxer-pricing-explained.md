@@ -47,11 +47,12 @@ Pay-as-you-go needs no subscription and no commitment, which makes it the most f
 | Persona email lookup                  | 25      |
 | Account summary (AI)                  | 100     |
 | Visitor pageview (event)              | 1       |
+| Webhook lead message                  | 1       |
 | Email open tracking                   | Free    |
 | Email clickthrough tracking           | Free    |
 | Form submit tracking                  | Free    |
 
-How many credits you use depends on your traffic and audience. For API users, [developers.leadboxer.com](https://developers.leadboxer.com) lists the cost per endpoint, including when a repeated lookup is not charged again.
+How many credits you use depends on your traffic and audience. For API users, [developers.leadboxer.com](https://developers.leadboxer.com) lists the cost per endpoint, including when a lookup is free. A repeated API lookup is charged again, so store the answer for up to 30 days and reuse it.
 
 ***
 
