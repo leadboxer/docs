@@ -77,6 +77,8 @@ A Persona describes the type of person you want to reach within your ideal custo
 * The visitor was on a consumer internet provider or mobile network, such as a home broadband or 4G connection. LeadBoxer filters out tens of thousands of these providers, so you don't see names like Vodafone or Comcast as companies.
 * The company's IP address isn't registered to it, for example when it uses shared office space or a VPN.
 
+Visits from hosting companies and cloud services are usually bots, servers or VPNs, not buyers. LeadBoxer recognises these networks and filters them out, so you see companies instead of data centres.
+
 The share of unknown companies is lower for B2B sites, for weekday traffic and for sites with regular visitors. To identify more of them, connect what visitors tell you themselves: form fills, logins and [email tracking](../integrations/email/README.md) turn an unknown visit into a known lead. Developers can run the same identification with the [IP to Company API](https://www.leadboxer.com/capabilities/ip-to-company).
 
 ### **s. e. = single event (visit)**
