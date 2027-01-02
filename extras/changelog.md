@@ -16,6 +16,42 @@ LeadBoxer can now send a lead to another tool the moment it visits your website,
 
 Read more: [Webhooks](../integrations/other/webhooks.md)
 
+## Free IP company checker
+
+Check which company we see behind your own internet connection, and correct it if it is wrong or missing. It is useful for everyone who tests their own website first and doesn't see their own company in LeadBoxer. You don't need an account.
+
+Open the [IP company checker](https://www.leadboxer.com/tools/ip-company-checker) or read more: [Why is my company shown wrong?](../guides/why-is-my-company-shown-wrong.md)
+
+## Fewer internet providers in your lead list
+
+Internet and network providers sometimes showed up as if they were companies visiting your website. We now filter out many more of them, so your lead list has less to skip. This applies to new visits. Leads you already have keep their name.
+
+## New Zapier app
+
+LeadBoxer for Zapier 2.0 sends new leads and new visits to the tools you already use, and looks up companies and people inside a Zap. You connect it with your API key and pick your dataset from a list.
+
+Do you have Zaps on the old version, where you logged in with your email address and API key? They stop working on **31 January 2027**. Open the Zap, pick the LeadBoxer step again and connect with your API key.
+
+Read more: [Zapier](../integrations/other/how-to-get-started-with-leadboxer-on-zapier/README.md)
+
+## Keep tracking visitors who use an ad blocker
+
+Some ad blockers stop the LeadBoxer script, so those visitors never reach your lead list. If your website runs on Cloudflare, you can now serve the script from your own subdomain. You can also send events straight from your own server.
+
+Read more: [Keep tracking working with ad blockers](../integrations/website/first-party-tracking-with-cloudflare.md) and [Send events from your server](../integrations/website/send-events-from-your-server.md)
+
+## Change your plan in the App
+
+You can now upgrade or downgrade under **Billing → Change Plan**, without emailing us. You see the price and the credits before you confirm. Upgrades start right away and downgrades start at your next renewal.
+
+Read more: [Billing & Subscription](../fundamentals/billing-and-subscription.md#change-your-plan)
+
+## Also new
+
+* LeadBoxer is now listed in the [Claude connectors directory](https://claude.ai/directory/leadboxer), and can find people by job title and their work email address from Claude and other AI assistants.
+* The Free plan and the free trial now have a monthly cap on people lookups. Paid plans have no cap. See [LeadBoxer Credits](../fundamentals/elements/leadboxer-credits.md).
+* Fixed: duplicating a segment could overwrite the original segment.
+
 ***
 
 NOVEMBER 2026
@@ -25,6 +61,11 @@ NOVEMBER 2026
 The API key page under **Integrations → Data → API key** is new. Account admins can now create up to 10 named API keys, for example one per integration, rotate a key when it may have leaked, and delete keys that are no longer used. Rotating or deleting a key takes effect immediately. Owners and admins get an email about every change.
 
 Read more: [Developer portal and API](../developers-and-api/developer-portal.md#manage-your-api-keys)
+## Persona matches and work emails use credits
+
+Finding people who match your personas now uses 10 credits for each match lookup that finds someone, and finding a work email address uses 25 credits. We look only once per company and persona, so returning visitors from the same company don't use credits again. Lookups that find nobody are free.
+
+Read more: [Goals & Targets](../fundamentals/elements/goals-and-targets.md)
 
 ***
 
@@ -33,6 +74,13 @@ OCTOBER 2026
 ## Contact enrichment on for everyone
 
 Contact enrichment is now on by default for every dataset on every plan, including new accounts. Leads with a business email address automatically get professional details such as job title and LinkedIn profile. Each enriched contact uses 50 credits. You can switch it off per dataset under **Datasets > Settings > Contact Enrichment**.
+## See what used your credits
+
+The Credit Overview page now splits your usage by kind, such as visitor identification, company enrichment and contact enrichment. You see how many credits each kind used per day, and how much came from the App and how much from the API.
+
+Everyone on the account now gets an email when 80% of the credits are used and when they run out. Before, only owners and admins did.
+
+Read more: [LeadBoxer Credits](../fundamentals/elements/leadboxer-credits.md)
 
 ***
 
