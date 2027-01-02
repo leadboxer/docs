@@ -15,7 +15,7 @@ Open the free [IP company checker](https://www.leadboxer.com/tools/ip-company-ch
 ## Why a company can be shown wrong
 
 * **The network changed hands.** Internet providers give IP ranges to new customers over time. A range that belonged to one company can later be used by another company, or by home users.
-* **You're on a shared network.** Home broadband, mobile, VPN and hosting networks are usually shared by many people, so the company we link to them is less reliable.
+* **You're on a shared network.** Home broadband, mobile and VPN networks are usually shared by many people, so the company we link to them is less reliable.
 * **You're working from home or a coworking space.** Visits from there carry the network of the provider or the building, not your employer.
 * **Your company's network isn't known yet.** If we haven't seen enough activity from a range, we may show no company at all.
 * **You're using iCloud Private Relay or a VPN.** Your traffic leaves through Apple's or the VPN provider's network, so we see theirs, not yours. To check your own network, turn off Limit IP Address Tracking for that Wi‑Fi (Settings → Wi‑Fi → ⓘ) or use another browser.
@@ -29,7 +29,7 @@ Open the free [IP company checker](https://www.leadboxer.com/tools/ip-company-ch
 
 Some requests are checked by our team before they count, for example when a network is already linked to another company, or when you ask us to show no company.
 
-Only business, education and government networks can be claimed. Home broadband, mobile, VPN and hosting networks are shared by many people, so they can't be claimed for one company.
+Only business, education and government networks can be claimed. Home broadband, mobile and VPN networks are shared by many people, so they can't be claimed for one company.
 
 ## Still wrong?
 

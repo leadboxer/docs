@@ -17,7 +17,7 @@ Your server calls `https://log.leadboxer.com/` with:
 
 * `si`: your dataset ID
 * `ti`: the name of the event, for example `trial_started`
-* `ip`: the IP address of the visitor who did it (otherwise LeadBoxer sees your server's IP and shows your hosting company)
+* `ip`: the IP address of the visitor who did it (otherwise LeadBoxer sees your server's IP instead of the visitor's)
 * the visitor's browser user agent as the `User-Agent` header
 * `uid` (the LeadBoxer user ID from `ot_uid()` in the browser) or `email`, so the event lands on the right lead
 
